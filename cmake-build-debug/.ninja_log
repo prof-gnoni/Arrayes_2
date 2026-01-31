@@ -1,0 +1,11 @@
+# ninja log v6
+29	187	7437014523013635	CMakeFiles/Arrayes.dir/mainArrayes.c.obj	4b757bea407e9d45
+68	885	7467135308761606	CMakeFiles/Arrayes.dir/arrayFunctions.c.obj	489ee90595045ac8
+885	1268	7467135316933007	Arrayes.exe	be082bf32ca9c3bf
+11	350	7915451357646531	CMakeFiles/Arrayes.dir/mainArrayes.c.obj	4b757bea407e9d45
+35	386	7915451357873116	CMakeFiles/Arrayes.dir/arrayFunctions.c.obj	489ee90595045ac8
+386	911	7915451361387385	Arrayes.exe	be082bf32ca9c3bf
+10	223	7915452101401924	CMakeFiles/Arrayes.dir/mainArrayes.c.obj	4b757bea407e9d45
+9	848	7915457057303224	CMakeFiles/Arrayes.dir/mainArrayes.c.obj	4b757bea407e9d45
+232	850	7915457059544296	CMakeFiles/Arrayes.dir/arrayFunctions.c.obj	489ee90595045ac8
+850	1519	7915457065714663	Arrayes.exe	be082bf32ca9c3bf
